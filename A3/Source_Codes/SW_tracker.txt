@@ -1,0 +1,15 @@
+loss->0.1latency->50
+loss->0.5latency->50
+loss->1latency->50
+loss->1.5latency->50
+loss->2latency->50
+loss->5latency->50
+loss->0.1latency->100
+loss->0.5latency->100
+loss->1latency->100
+loss->1.5latency->100
+loss->2latency->100
+loss->5latency->100
+loss->0.1latency->150
+loss->0.5latency->150
+loss->1latency->150
